@@ -5,7 +5,7 @@ of work; a **Kanban board** controls the flow inside them. Every card is one
 small, testable change that maps to a requirement in [`SPEC.md`](SPEC.md)
 (F1–F10) or to the infrastructure needed to meet it.
 
-Status: **M0 – Setup** · Last board update: 2026-11-05
+Status: **M0 – Setup** · Last board update: 2026-11-23
 
 ---
 
@@ -105,19 +105,20 @@ next forecast.
 
 | # | Milestone | Spec | Effort | Target window | Exit criteria |
 |---|---|---|---|---|---|
-| M0 | Setup | — | 1 d | Oct 14–15 | Credentials in local `.env` only; reference notes reviewed. |
-| M1 | Skeleton | NFR | 1–2 d | Oct 15–17 | Clean clone boots and tests pass with documented commands. |
-| M2 | Webhook verification | F1 | 1 d | Oct 19–20 | Meta marks the webhook as verified. |
-| M3 | Signature | F2 | 1 d | Oct 20–21 | 6 signature tests pass; unsigned POST gets 401. |
-| M4 | Receive & persist | F3, F4 | 3–4 d | Oct 21–24 | Repository tests pass on MySQL; a duplicate webhook leaves one row. |
-| M5 | First echo | F8 | 1 d | Oct 26–27 | A message from my phone gets an echo back. |
-| M6 | LLM with tools | F5, F6, F9, F10 | 4–5 d | Oct 27–Nov 3 | My order → status; another number's order → "not found". |
-| M7 | Human handoff | F7 | 2–3 d | Nov 3–6 | Asking for an agent: bot replies once, then stays silent until released. |
-| M8 | Prompt & evals | F5 | 3 d | Nov 6–11 | Pass rate published; every prompt change has a motivating case. |
-| M9 | Close-out | all | 2 d | Nov 11–17 | Acceptance criteria in `SPEC.md` met from a clean clone. |
+| M0 | Setup | — | 1 d | Nov 23–25 | Credentials in local `.env` only; reference notes reviewed. |
+| M1 | Skeleton | NFR | 1–2 d | Nov 26–27 | Clean clone boots and tests pass with documented commands. |
+| M2 | Webhook verification | F1 | 1 d | Nov 27–28 | Meta marks the webhook as verified. |
+| M3 | Signature | F2 | 1 d | Nov 28–30 | 6 signature tests pass; unsigned POST gets 401. |
+| M4 | Receive & persist | F3, F4 | 3–4 d | Dec 1–4 | Repository tests pass on MySQL; a duplicate webhook leaves one row. |
+| M5 | First echo | F8 | 1 d | Dec 5–7 | A message from my phone gets an echo back. |
+| M6 | LLM with tools | F5, F6, F9, F10 | 4–5 d | Dec 7–12 | My order → status; another number's order → "not found". |
+| M7 | Human handoff | F7 | 2–3 d | Dec 12–16 | Asking for an agent: bot replies once, then stays silent until released. |
+| M8 | Prompt & evals | F5 | 3 d | Dec 16–21 | Pass rate published; every prompt change has a motivating case. |
+| M9 | Close-out | all | 2 d | Dec 21–23 | Acceptance criteria in `SPEC.md` met from a clean clone. |
 
 Effort is focused part-time days. Target windows are forecasts, revised with
-the flow metrics at the end of each milestone.
+the flow metrics at the end of each milestone. Re-forecast on 2026-11-23 for a start that day, at about 3 working
+hours a day, Monday to Saturday; Dec 24–26 is kept as margin.
 
 ---
 
