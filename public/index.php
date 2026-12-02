@@ -2,23 +2,24 @@
 
 declare(strict_types=1);
 
+use App\Http\Kernel;
+
+require_once __DIR__ . "/../vendor/autoload.php";
+
 $method = $_SERVER["REQUEST_METHOD"] ?? "GET";
-$path = parse_url($_SERVER["REQUEST_URI"] ?? "/", PHP_URL_PATH);
+$uri = $_SERVER["REQUEST_URI"] ?? "/";
+$path = parse_url($uri, PHP_URL_PATH);
 
-header("Content-Type: application/json; charset=utf-8");
-
-if ($path === "/health") {
-    if ($method !== "GET") {
-        header("Allow: GET");
-        http_response_code(405);
-        echo json_encode(["error" => "Method not allowed"]);
-        exit;
-    }
-
-    http_response_code(200);
-    echo json_encode(["status" => "ok"]);
-    exit;
+if (!is_string($path)) {
+    $path = "/";
 }
 
-http_response_code(404);
-echo json_encode(["error" => "Not found"]);
+$response = (new Kernel())->handle($method, $path);
+
+http_response_code($response->statusCode);
+
+foreach ($response->headers as $name => $value) {
+    header($name . ": " . $value);
+}
+
+echo $response->body;
