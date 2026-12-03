@@ -5,7 +5,7 @@ of work; a **Kanban board** controls the flow inside them. Every card is one
 small, testable change that maps to a requirement in [`SPEC.md`](SPEC.md)
 (F1–F10) or to the infrastructure needed to meet it.
 
-Status: **M0 – Setup** · Last board update: 2026-11-23
+Status: **M1 – Skeleton in progress** · Last board update: 2026-12-03
 
 ---
 
@@ -89,15 +89,28 @@ next forecast.
 
 | Backlog | Ready | In progress | Review | Done |
 |---|---|---|---|---|
-| M2-01 … M2-03 | M0-01 Spec | — | — | M0-06 Repo & secret guardrails (10-14 → 10-14) |
-| M3-01 … M3-02 | M0-07 WhatsApp notes | | | M1-01 Containers (10-14 → 11-05) |
-| M4-01 … M4-08 | M0-03 Meta app | | | M1-02 Toolchain (10-14 → 11-05) |
-| M5-01 … M5-04 | M0-05 Local `.env` | | | M0-02 Store name (11-23 → 11-23) |
-| M6-01 … M6-07 | M0-08 … M0-09 Notes | | | M0-04 LLM account (11-23 → 11-23) |
-| M7-01 … M7-05 | M1-03 … M1-06 | | | |
+| M2-01 … M2-03 | M0-01 Spec | — | — | M0-06 Repo & secret guardrails (10-14 → 10-14); M0-07 WhatsApp notes (12-03) |
+| M3-01 … M3-02 | M0-03 Meta app | | | M1-01 Containers (10-14 → 11-05); M0-08 LLM notes (12-03) |
+| M4-01 … M4-08 | M0-05 Local `.env` | | | M1-02 Toolchain (10-14 → 11-05); M1-03 HTTP entry point & health endpoint (12-02) |
+| M5-01 … M5-04 | M0-09 Notes | | | M0-02 Store name (11-23 → 11-23); M1-05 Health-endpoint test (12-02) |
+| M6-01 … M6-07 | M1-04 Migration runner | | | M0-04 LLM account (11-23 → 11-23); M1-06 Development guide (12-03) |
+| M7-01 … M7-05 | | | | |
 | M8-01 … M8-05 | | | | |
 | M9-01 … M9-06 | | | | |
 | M1-07 CI (optional) | | | | |
+
+---
+
+### Current focus
+
+- **Next implementation card:** M1-04, the migration runner. It is the only
+  remaining ready skeleton card.
+- **Still required setup:** M0-01 (spec), M0-03 (Meta app), M0-05 (local
+  credentials), and M0-09 (prompt and eval reference notes).
+- **Follow-up verification:** the published WhatsApp and LLM reference skills
+  retain their explicit **Not verified** items. Test those behaviors with real
+  credentials and the relevant implementation cards; they are not claims of
+  implemented product behavior.
 
 ---
 
