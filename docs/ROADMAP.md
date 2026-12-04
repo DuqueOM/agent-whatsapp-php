@@ -5,7 +5,7 @@ of work; a **Kanban board** controls the flow inside them. Every card is one
 small, testable change that maps to a requirement in [`SPEC.md`](SPEC.md)
 (F1–F10) or to the infrastructure needed to meet it.
 
-Status: **M1 – Skeleton in progress** · Last board update: 2026-12-03
+Status: **M1 – Skeleton in progress** · Last board update: 2026-12-04
 
 ---
 
@@ -89,11 +89,11 @@ next forecast.
 
 | Backlog | Ready | In progress | Review | Done |
 |---|---|---|---|---|
-| M2-01 … M2-03 | M0-01 Spec | — | — | M0-06 Repo & secret guardrails (10-14 → 10-14); M0-07 WhatsApp notes (12-03) |
+| M2-01 … M2-03 | M0-01 Spec | — | M1-04 Migration runner | M0-06 Repo & secret guardrails (10-14 → 10-14); M0-07 WhatsApp notes (12-03) |
 | M3-01 … M3-02 | M0-03 Meta app | | | M1-01 Containers (10-14 → 11-05); M0-08 LLM notes (12-03) |
 | M4-01 … M4-08 | M0-05 Local `.env` | | | M1-02 Toolchain (10-14 → 11-05); M1-03 HTTP entry point & health endpoint (12-02) |
 | M5-01 … M5-04 | M0-09 Notes | | | M0-02 Store name (11-23 → 11-23); M1-05 Health-endpoint test (12-02) |
-| M6-01 … M6-07 | M1-04 Migration runner | | | M0-04 LLM account (11-23 → 11-23); M1-06 Development guide (12-03) |
+| M6-01 … M6-07 | | | | M0-04 LLM account (11-23 → 11-23); M1-06 Development guide (12-03) |
 | M7-01 … M7-05 | | | | |
 | M8-01 … M8-05 | | | | |
 | M9-01 … M9-06 | | | | |
@@ -103,8 +103,9 @@ next forecast.
 
 ### Current focus
 
-- **Next implementation card:** M1-04, the migration runner. It is the only
-  remaining ready skeleton card.
+- **Current review:** M1-04, the migration runner. Complete line-by-line review
+  and add an integration test for a partially applied SQL file before closing
+  the card. M1 still requires its clean-clone acceptance check.
 - **Still required setup:** M0-01 (spec), M0-03 (Meta app), M0-05 (local
   credentials), and M0-09 (prompt and eval reference notes).
 - **Follow-up verification:** the published WhatsApp and LLM reference skills

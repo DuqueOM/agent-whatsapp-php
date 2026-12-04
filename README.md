@@ -11,6 +11,7 @@ The application enters through `public/index.php` and routes requests through a 
 - `GET /health` returns `200` with `{"status":"ok"}`.
 - Other methods on `/health` return `405` and advertise `Allow: GET`.
 - Unknown paths return a JSON `404` response.
+- A migration runner applies SQL files in order and records completed files; see the [development guide](docs/DEVELOPMENT.md) for usage and recovery precautions.
 
 This is an application skeleton, not yet a WhatsApp agent. It does not yet verify or process webhooks, store messages, send replies, or call an LLM.
 
@@ -36,7 +37,7 @@ The app is available at `http://localhost:8088` by default. Change the port with
 
 ## Next work
 
-The remaining roadmap work begins with the rest of the skeleton, including migration support. Subsequent milestones cover Meta webhook verification and signatures, message persistence and idempotency, WhatsApp sending, LLM tool calls with ownership checks, human handoff, and evaluation.
+The migration runner is under review as part of the skeleton milestone. Subsequent milestones cover Meta webhook verification and signatures, message persistence and idempotency, WhatsApp sending, LLM tool calls with ownership checks, human handoff, and evaluation.
 
 ## Project scope
 

@@ -139,6 +139,27 @@ docker compose exec app composer analyse
 
 The Composer scripts are defined in `composer.json`. The project uses PHPUnit for tests, PHP_CodeSniffer for PSR-12 style checks and PHPStan at level 6 for static analysis.
 
+## Database migrations
+
+With the services running, apply the SQL files in `migrations/` to the database
+configured by `DB_DATABASE`:
+
+```bash
+docker compose exec app php bin/migrate.php
+```
+
+Files are applied in filename order. Completed filenames are recorded in
+`schema_migrations` and skipped on subsequent runs. The runner takes a MySQL
+lock for the selected database; if another runner holds it, wait for that run
+to finish and retry. The lock does not stop manual database changes.
+
+MySQL schema statements can take effect before a later statement fails. If a
+migration fails, do not immediately retry: inspect the named file and the
+database state first. Determine whether partial changes need manual repair or a
+restore before retrying. Do not mark a migration as completed without verifying
+that all of its intended changes were applied. Never print credentials while
+diagnosing a failure.
+
 ## 6. Pre-commit hook
 
 The repository includes a versioned hook in `.githooks/pre-commit`.
